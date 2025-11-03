@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PKPL - Website Rental Mobil ASSA Rent</title>
+  <style>
+    :root {
+      --primary: #004aad;
+      --secondary: #00a2ff;
+      --bg: #f5f9ff;
+      --text: #222;
+      --card: #fff;
+      --shadow: rgba(0,0,0,0.1);
+      --radius: 12px;
+      font-family: "Segoe UI", Tahoma, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(90deg, var(--primary), var(--secondary));
+      color: #fff;
+      text-align: center;
+      padding: 25px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 26px;
+      letter-spacing: 0.5px;
+    }
+
+    header p {
+      margin: 6px 0 0;
+      font-size: 15px;
+      opacity: 0.9;
+    }
+
+    .container {
+      max-width: 1000px;
+      background: var(--card);
+      margin: 30px auto;
+      padding: 40px;
+      border-radius: var(--radius);
+      box-shadow: 0 8px 25px var(--shadow);
+    }
+
+    /* Biodata Section */
+    .biodata {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 3px solid var(--primary);
+      padding-bottom: 20px;
+      margin-bottom: 30px;
+    }
+
+    .biodata .info {
+      flex: 1;
+    }
+
+    .biodata h2 {
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+
+    .biodata p {
+      margin: 5px 0;
+      font-size: 15px;
+    }
+
+    .biodata a {
+      color: var(--secondary);
+      text-decoration: none;
+      transition: 0.2s;
+    }
+
+    .biodata a:hover {
+      color: var(--primary);
+      text-decoration: underline;
+    }
+
+    .biodata img {
+      width: 130px;
+      border-radius: 10px;
+      margin-left: 40px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+
+    /* Table section */
+    h2 {
+      color: var(--primary);
+      border-left: 6px solid var(--secondary);
+      padding-left: 10px;
+      margin-top: 30px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+
+    th, td {
+      border: 1px solid #dbe5f3;
+      padding: 10px 12px;
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--primary);
+      color: #fff;
+      text-align: left;
+    }
+
+    tr:nth-child(even) {
+      background: #f0f6ff;
+    }
+
+    tr:hover {
+      background: #e6f2ff;
+    }
+
+    /* Gallery */
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 25px;
+    }
+
+    .gallery img {
+      width: 32%;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px var(--shadow);
+      transition: transform 0.3s ease;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      text-align: center;
+      color: #666;
+      padding: 20px;
+      font-size: 14px;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 700px) {
+      .biodata {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .biodata img {
+        margin: 20px 0 0 0;
+      }
+      .gallery img {
+        width: 48%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>PENGUJIAN DAN KUALITAS PERANGKAT LUNAK</h1>
+    <p>Website Rental Mobil ASSA Rent</p>
+  </header>
+
+  <div class="container">
+
+    <section class="biodata">
+      <div class="info">
+        <p><strong>Nama :</strong> Josi Leonardo Davinsi Saragih</p>
+        <p><strong>Nim :</strong> 223303030630</p>
+        <p><strong>Program Studi :</strong> S1 Teknik Informatika</p>
+        <p><strong>Mata Kuliah :</strong> Pengujian Kualitas Perangkat Lunak</p>
+        <p><strong>Dosen Pengampu :</strong> Achmad Ridwan, S.T., M.Si.</p>
+        <p><strong>Website :</strong> <a href="https://www.assarent.co.id" target="_blank">www.assarent.co.id</a></p>
+      </div>
+      <img src="images/logo.jpeg" alt="Logo ASSA Rent">
+    </section>
+
+    <section>
+      <h2>Siklus Pengembangan Website Rental Mobil ASSA Rent</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Siklus</th>
+            <th>Aktivitas</th>
+            <th>Dokumen yang Dihasilkan</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1. Perencanaan</td>
+            <td>- Menentukan tujuan dan ruang lingkup proyek.<br>- Menyusun jadwal, anggaran, serta sumber daya proyek.<br>- Menetapkan target pengembangan website ASSA Rent.</td>
+            <td>- Dokumen Rencana Proyek.<br>- Studi Kelayakan.<br>- Jadwal & Anggaran.</td>
+          </tr>
+          <tr>
+            <td>2. Analisis Sistem</td>
+            <td>- Mengumpulkan kebutuhan pengguna (pelanggan & admin).<br>- Menganalisis proses bisnis rental mobil.<br>- Menentukan kebutuhan sistem (fungsional & non-fungsional).</td>
+            <td>- Dokumen Analisis Kebutuhan Sistem (SRS).<br>- Diagram proses bisnis.</td>
+          </tr>
+          <tr>
+            <td>3. Desain</td>
+            <td>- Mendesain antarmuka pengguna (UI/UX).<br>- Mendesain basis data (ERD).<br>- Membuat arsitektur sistem & navigasi.</td>
+            <td>- Dokumen Desain Sistem.<br>- Desain UI/UX.<br>- Diagram ERD & DFD.</td>
+          </tr>
+          <tr>
+            <td>4. Pengembangan</td>
+            <td>- Membangun modul front-end & back-end.<br>- Mengembangkan API & koneksi database.<br>- Mengintegrasikan sistem sesuai rancangan.</td>
+            <td>- Source code.<br>- Dokumentasi teknis pengembangan.</td>
+          </tr>
+          <tr>
+            <td>5. Pengujian</td>
+            <td>- Melakukan pengujian unit, integrasi & sistem.<br>- Melakukan uji performa & keamanan.<br>- Uji penerimaan pengguna (UAT).</td>
+            <td>- Laporan hasil pengujian.<br>- Dokumen UAT.</td>
+          </tr>
+          <tr>
+            <td>6. Implementasi</td>
+            <td>- Melakukan instalasi & konfigurasi server.<br>- Melatih admin & pengguna sistem.<br>- Migrasi data ke sistem baru.</td>
+            <td>- Dokumen Implementasi.<br>- Panduan Pengguna.<br>- Laporan Migrasi Data.</td>
+          </tr>
+          <tr>
+            <td>7. Operasional</td>
+            <td>- Sistem mulai digunakan oleh pelanggan & admin.<br>- Monitoring performa website.<br>- Menangani kendala awal penggunaan.</td>
+            <td>- Laporan Operasional.<br>- Log Aktivitas Sistem.</td>
+          </tr>
+          <tr>
+            <td>8. Pemeliharaan</td>
+            <td>- Memperbaiki bug atau error.<br>- Melakukan pembaruan keamanan & fitur minor.<br>- Memberikan dukungan teknis kepada pengguna.</td>
+            <td>- Laporan Pemeliharaan.<br>- Catatan Perubahan (Change Log).</td>
+          </tr>
+          <tr>
+            <td>9. Evaluasi & Pengembangan Lanjutan</td>
+            <td>- Mengevaluasi performa sistem & kepuasan pengguna.<br>- Menyusun rekomendasi fitur baru.<br>- Merencanakan versi lanjutan dari website.</td>
+            <td>- Laporan Evaluasi Sistem.<br>- Dokumen Rencana Pengembangan Selanjutnya.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Tampilan Website Rental Mobil</h2>
+      <div class="gallery">
+        <img src="images/foto1.png" alt="Tampilan Website 1">
+        <img src="images/foto2.png" alt="Tampilan Website 2">
+        <img src="images/foto3.png" alt="Tampilan Website 3">
+        <img src="images/foto4.png" alt="Tampilan Website 4">
+        <img src="images/foto5.png" alt="Tampilan Website 5">
+        <img src="images/foto6.png" alt="Tampilan Website 6">
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    © 2025 ASSA Rent | Website Pengembangan Sistem Informasi oleh Josi Leonardo Davinsi Saragih
+  </footer>
+
+</body>
+</html>
